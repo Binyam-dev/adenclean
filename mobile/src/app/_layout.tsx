@@ -1,3 +1,5 @@
+/* eslint-disable import/namespace -- expo-splash-screen's types are a re-export
+   chain the import plugin cannot follow on Windows; tsc checks these calls. */
 import {
   BricolageGrotesque_700Bold,
   BricolageGrotesque_800ExtraBold,
